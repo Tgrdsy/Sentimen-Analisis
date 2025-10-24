@@ -1,0 +1,395 @@
+{
+  "statistics": {
+    "positif": 14,
+    "negatif": 9,
+    "netral": 7,
+    "total": 30
+  },
+  "results": [
+    {
+      "original_text": "@idextratime @officialinews_ Kok ada ya orang yg pede indo bisa lolos pildun? Secara realistis sih nggak soalnya pemain timnas tuh ngak sebagus ekspetasi orang indonesia yg suka hyperbola",
+      "cleaned_text": "idextratime officialinews kok ada ya orang yg pede indo bisa lolos pildun cara realistis sih nggak soal main timnas tuh ngak bagus ekspetasi orang indonesia yg suka hyperbola",
+      "sentiment": "positif",
+      "positive_score": 2,
+      "negative_score": 1,
+      "positive_tokens": [
+        "realistis",
+        "bagus"
+      ],
+      "negative_tokens": [
+        "cara"
+      ]
+    },
+    {
+      "original_text": "Timnas Indonesia akan lakukan apa pun untuk menang  Pelatih timnas Indonesia Patrick Kluivert mengaku timnya akan melakukan apa pun di putaran keempat Kualifikasi Piala Dunia 2026 zona Asia\n\n#Kluivert #TimnasIndonesia #KualifikasiPialaDunia #Garuda #LawanTanpaTakut https://t.co/izSze7xvEN",
+      "cleaned_text": "timnas indonesia akan laku apa pun untuk menang latih timnas indonesia patrick kluivert aku tim akan laku apa pun di putar empat kualifikasi piala dunia 2026 zona asia kluivert timnasindonesia kualifikasipialadunia garuda lawantanpatakut https t co izsze7xven",
+      "sentiment": "positif",
+      "positive_score": 2,
+      "negative_score": 0,
+      "positive_tokens": [
+        "menang",
+        "piala"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "@peachyonna haloo yuu yang mau dukung timnas indonesia aku jual vision+ premium ultimate &amp; rcti+ ultimate\n\n— VISION+ ULTIMATE\n   (SHARING 2U)\n1 HARI: 23.000\n1 MINGGU: 35.000\n1 BULAN: 37.000  \n  —PRIVATE: 1 BULAN 50.000\n\nRCTI+ ULTIMATE \n1 HARI: 15.000\n1 BULAN 28.000\n—PRIVATE 1 BULAN: 45.000",
+      "cleaned_text": "peachyonna haloo yuu yang mau dukung timnas indonesia aku jual vision premium ultimate amp rcti ultimate vision ultimate sharing 2u 1 hari 23 000 1 minggu 35 000 1 bulan 37 000 private 1 bulan 50 000 rcti ultimate 1 hari 15 000 1 bulan 28 000 private 1 bulan 45 000",
+      "sentiment": "positif",
+      "positive_score": 1,
+      "negative_score": 0,
+      "positive_tokens": [
+        "dukung"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Prabowo Janjikan Bonus Besar jika Timnas Indonesia Tembus Piala Dunia\nhttps://t.co/cDBJm1A1Yy",
+      "cleaned_text": "prabowo janji bonus besar jika timnas indonesia tembus piala dunia https t co cdbjm1a1yy",
+      "sentiment": "positif",
+      "positive_score": 4,
+      "negative_score": 0,
+      "positive_tokens": [
+        "janji",
+        "bonus",
+        "besar",
+        "piala"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "kalo timnas indonesia lolos piala dunia, kalian bakal ngelakuin apa?",
+      "cleaned_text": "kalo timnas indonesia lolos piala dunia kalian bakal ngelakuin apa",
+      "sentiment": "positif",
+      "positive_score": 1,
+      "negative_score": 0,
+      "positive_tokens": [
+        "piala"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Timnas Indonesia Tantang Arab Saudi di Kualifikasi Piala Dunia 2026: Ujian Perdana Patrick Kluivert dan Peluang Naik ke Peringkat 113 Dunia via @infosumbar https://t.co/PBAWsbYk6r\n\n#infosumbar #Timnas #Indonesia #Sepakbola",
+      "cleaned_text": "timnas indonesia tantang arab saudi di kualifikasi piala dunia 2026 uji perdana patrick kluivert dan peluang naik ke peringkat 113 dunia via infosumbar https t co pbawsbyk6r infosumbar timnas indonesia sepakbola",
+      "sentiment": "positif",
+      "positive_score": 1,
+      "negative_score": 0,
+      "positive_tokens": [
+        "piala"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Timnas Indonesia bakal menantang Arab Saudi di King Abdullah Sport City Stadium pada pukul 00.15 WIB. Jelang laga ini, mari kita lihat bagaimana rekor pertemuan kedua tim sepanjang sejarah perjumpaan mereka. \n\nKreatif: Sayid Al Ghifari \n\n#TimnasIndonesia #SepakbolaAsia https://t.co/iNMuFPCyb2",
+      "cleaned_text": "timnas indonesia bakal tantang arab saudi di king abdullah sport city stadium pada pukul 00 15 wib jelang laga ini mari kita lihat bagaimana rekor temu dua tim panjang sejarah jumpa mereka kreatif sayid al ghifari timnasindonesia sepakbolaasia https t co inmufpcyb2",
+      "sentiment": "netral",
+      "positive_score": 1,
+      "negative_score": 1,
+      "positive_tokens": [
+        "kreatif"
+      ],
+      "negative_tokens": [
+        "panjang"
+      ]
+    },
+    {
+      "original_text": "@TheLilywhitesID 8 🟨 yg dapet pertama Timnas Indonesia",
+      "cleaned_text": "thelilywhitesid 8 yg dapet pertama timnas indonesia",
+      "sentiment": "netral",
+      "positive_score": 0,
+      "negative_score": 0,
+      "positive_tokens": [],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Duel Timnas Indonesia vs Arab Saudi itu berlangsung di Stadion King Abdullah, Jeddah, Rabu (8/10/2025) waktu setempat atau Kamis (9/10/2025) dini hari WIB. Pelatih Timnas Indonesia Patrick Kluivert memutuskan mencoret enam pemain dari daftar skuad utama, termasuk Verdonk. \n\nLima https://t.co/9ovU5m2vcd",
+      "cleaned_text": "duel timnas indonesia vs arab saudi itu langsung di stadion king abdullah jeddah rabu 8 10 2025 waktu tempat atau kamis 9 10 2025 dini hari wib latih timnas indonesia patrick kluivert putus coret enam main dari daftar skuad utama masuk verdonk lima https t co 9ovu5m2vcd",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 1,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "putus"
+      ]
+    },
+    {
+      "original_text": "@svmmersfluffy @persikfckediri Bio itu \"Dadi siji gawe Timnas Indonesia\" artinya \"Jadi satu untuk Timnas Indonesia!\" Ajakan buat bersatu dukung tim nasional sepak bola kita. 🔥💜🇮🇩",
+      "cleaned_text": "svmmersfluffy persikfckediri bio itu dadi siji gawe timnas indonesia arti jadi satu untuk timnas indonesia aja buat satu dukung tim nasional sepak bola kita",
+      "sentiment": "positif",
+      "positive_score": 1,
+      "negative_score": 0,
+      "positive_tokens": [
+        "dukung"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "@idextratime Jersey timnas indonesia saat dulu adidas jdi aparel resmi https://t.co/Ff2rLjWpfO",
+      "cleaned_text": "idextratime jersey timnas indonesia saat dulu adidas jdi aparel resmi https t co ff2rljwpfo",
+      "sentiment": "netral",
+      "positive_score": 0,
+      "negative_score": 0,
+      "positive_tokens": [],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "@hotwing3890 @ftblindonesia Coba sebelum ngalahin Kuwait, kapan terakhir timnas Indonesia bisa menang away lawan tim timur tengah?",
+      "cleaned_text": "hotwing3890 ftblindonesia coba belum ngalahin kuwait kapan akhir timnas indonesia bisa menang away lawan tim timur tengah",
+      "sentiment": "negatif",
+      "positive_score": 1,
+      "negative_score": 2,
+      "positive_tokens": [
+        "menang"
+      ],
+      "negative_tokens": [
+        "ngalahin",
+        "lawan"
+      ]
+    },
+    {
+      "original_text": "Himbauan dari Garuda Saudi untuk Fans Timnas Indonesia, Jangan Beli Tiket Jatah Fans Arab Saudi!\n\nhttps://t.co/lGGwOL5sHq",
+      "cleaned_text": "himbauan dari garuda saudi untuk fans timnas indonesia jangan beli tiket jatah fans arab saudi https t co lggwol5shq",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 1,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "beli"
+      ]
+    },
+    {
+      "original_text": "@UpdateBolabola Timnas Indonesia mungkin satu-satunya yg merangkak betul2 dari bawah, dari lawan Brunei di R1 sampai ke R4. Perlu ada film dokumenter jika nanti lolos WC. Satu2nya tim yang melawan kemustahilan!",
+      "cleaned_text": "updatebolabola timnas indonesia mungkin satu satu yg rangkak betul2 dari bawah dari lawan brunei di r1 sampai ke r4 perlu ada film dokumenter jika nanti lolos wc satu2nya tim yang lawan mustahil",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 5,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "mungkin",
+        "lawan",
+        "perlu",
+        "lawan",
+        "mustahil"
+      ]
+    },
+    {
+      "original_text": "Jadwal Timnas Indonesia Vs Arab Saudi di Kualifikasi Piala Dunia 2026, Malam Ini\n\nSelengkapnya &gt;&gt;&gt; https://t.co/ibKjEQ3poi\n\nhttps://t.co/L7B9IEhaLH",
+      "cleaned_text": "jadwal timnas indonesia vs arab saudi di kualifikasi piala dunia 2026 malam ini lengkap gt gt gt https t co ibkjeq3poi https t co l7b9iehalh",
+      "sentiment": "netral",
+      "positive_score": 1,
+      "negative_score": 1,
+      "positive_tokens": [
+        "piala"
+      ],
+      "negative_tokens": [
+        "lengkap"
+      ]
+    },
+    {
+      "original_text": "Mau ikutan doa juga semoga timnas menang lawan KSA. Gak usah muluk2. 1-0 utk kemenangan Indonesia, mau goal penalti kek, jungkir balik kek, gelundungan, lempar lembing, apapun juga gue gak akan bnyk komen. Yg penting menang. Yg komen negatif teserah. Aura klian kan emg gelap.",
+      "cleaned_text": "mau ikut doa juga moga timnas menang lawan ksa gak usah muluk2 1 0 utk menang indonesia mau goal penalti kek jungkir balik kek gelundung lempar lembing apa juga gue gak akan bnyk komen yg penting menang yg komen negatif teserah aura klian kan emg gelap",
+      "sentiment": "netral",
+      "positive_score": 4,
+      "negative_score": 4,
+      "positive_tokens": [
+        "menang",
+        "menang",
+        "penting",
+        "menang"
+      ],
+      "negative_tokens": [
+        "lawan",
+        "penalti",
+        "negatif",
+        "gelap"
+      ]
+    },
+    {
+      "original_text": "Himbauan dari Garuda Saudi untuk Fans Timnas Indonesia, Jangan Beli Tiket Jatah Fans Arab Saudi!\n\nhttps://t.co/DWJ9GfOO5x",
+      "cleaned_text": "himbauan dari garuda saudi untuk fans timnas indonesia jangan beli tiket jatah fans arab saudi https t co dwj9gfoo5x",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 1,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "beli"
+      ]
+    },
+    {
+      "original_text": "@TimnasIndonesia Timnas Indonesia mungkin satu-satunya yg merangkak betul2 dari bawah, dari lawan Brunei di R1 sampai ke R4. Perlu ada film dokumenter jika nanti lolos WC. Satu2nya tim yang melawan kemustahilan!",
+      "cleaned_text": "timnasindonesia timnas indonesia mungkin satu satu yg rangkak betul2 dari bawah dari lawan brunei di r1 sampai ke r4 perlu ada film dokumenter jika nanti lolos wc satu2nya tim yang lawan mustahil",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 5,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "mungkin",
+        "lawan",
+        "perlu",
+        "lawan",
+        "mustahil"
+      ]
+    },
+    {
+      "original_text": "EKSKLUSIF! Harus Absen saat Timnas Indonesia Hadapi Arab Saudi, Calvin Verdonk Tetap Tersenyum: Terima Kasih Dukungannya, Terus Support Kami https://t.co/tUbCz2UkqK",
+      "cleaned_text": "eksklusif harus absen saat timnas indonesia hadap arab saudi calvin verdonk tetap senyum terima kasih dukung terus support kami https t co tubcz2ukqk",
+      "sentiment": "positif",
+      "positive_score": 4,
+      "negative_score": 0,
+      "positive_tokens": [
+        "tetap",
+        "senyum",
+        "terima",
+        "dukung"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Jadwal Timnas Indonesia Vs Arab Saudi di Kualifikasi Piala Dunia 2026, Malam Ini\n\nSelengkapnya &gt;&gt;&gt; https://t.co/WXPnp4Njru\n\nhttps://t.co/DEyXjMJkju",
+      "cleaned_text": "jadwal timnas indonesia vs arab saudi di kualifikasi piala dunia 2026 malam ini lengkap gt gt gt https t co wxpnp4njru https t co deyxjmjkju",
+      "sentiment": "netral",
+      "positive_score": 1,
+      "negative_score": 1,
+      "positive_tokens": [
+        "piala"
+      ],
+      "negative_tokens": [
+        "lengkap"
+      ]
+    },
+    {
+      "original_text": "Tiket Piala Dunia 2026 dijual mulai dari Rp 1,6 juta hingga Rp 1,2 miliar. Timnas Indonesia akan dibanjiri dukungan jika tampil di pentas dunia, tahun depan. #Olahraga #AdadiKompas\n\nhttps://t.co/wcgqc1XWlQ",
+      "cleaned_text": "tiket piala dunia 2026 jual mulai dari rp 1 6 juta hingga rp 1 2 miliar timnas indonesia akan banjir dukung jika tampil di pentas dunia tahun depan olahraga adadikompas https t co wcgqc1xwlq",
+      "sentiment": "positif",
+      "positive_score": 2,
+      "negative_score": 0,
+      "positive_tokens": [
+        "piala",
+        "dukung"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "Patrick Kluivert telah menetapkan daftar pemain Timnas Indonesia untuk laga perdana Grup B putaran 4 Kualifikasi Piala Dunia 2026 melawan Arab Saudi di Jeddah, Kamis (9/10/2025) dini hari WIB. Enam pemain resmi dicoret dari skuad, sebagaimana disampaikan Manajer sekaligus Ketua https://t.co/I5J5ELoYbx",
+      "cleaned_text": "patrick kluivert telah tetap daftar main timnas indonesia untuk laga perdana grup b putar 4 kualifikasi piala dunia 2026 lawan arab saudi di jeddah kamis 9 10 2025 dini hari wib enam main resmi coret dari skuad bagaimana sampai manajer sekaligus ketua https t co i5j5eloybx",
+      "sentiment": "positif",
+      "positive_score": 2,
+      "negative_score": 1,
+      "positive_tokens": [
+        "tetap",
+        "piala"
+      ],
+      "negative_tokens": [
+        "lawan"
+      ]
+    },
+    {
+      "original_text": "@garagarabola_ Timnas Indonesia mungkin satu-satunya yg merangkak betul2 dari bawah, dari lawan Brunei di R1 sampai ke R4. Perlu ada film dokumenter jika nanti lolos WC. Satu2nya tim yang melawan kemustahilan!",
+      "cleaned_text": "garagarabola timnas indonesia mungkin satu satu yg rangkak betul2 dari bawah dari lawan brunei di r1 sampai ke r4 perlu ada film dokumenter jika nanti lolos wc satu2nya tim yang lawan mustahil",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 5,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "mungkin",
+        "lawan",
+        "perlu",
+        "lawan",
+        "mustahil"
+      ]
+    },
+    {
+      "original_text": "cukup arsenal yg bikin overthinking mules tiap match buat timnas gw all the best ya 🫶 gw g bisa nonton tinggal liat hasil besok gimna ya 😉 God Bless timnas Indonesia",
+      "cleaned_text": "cukup arsenal yg bikin overthinking mules tiap match buat timnas gw all the best ya gw g bisa nonton tinggal liat hasil besok gimna ya god bless timnas indonesia",
+      "sentiment": "positif",
+      "positive_score": 1,
+      "negative_score": 0,
+      "positive_tokens": [
+        "cukup"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "6 Pemain Dicoret dari Timnas Indonesia Vs Arab Saudi, Calvin Verdonk Salah Satunya\n\nhttps://t.co/wL3cl2OVaw",
+      "cleaned_text": "6 main coret dari timnas indonesia vs arab saudi calvin verdonk salah satu https t co wl3cl2ovaw",
+      "sentiment": "negatif",
+      "positive_score": 0,
+      "negative_score": 1,
+      "positive_tokens": [],
+      "negative_tokens": [
+        "salah"
+      ]
+    },
+    {
+      "original_text": "4 Cara Nonton Live Streaming Arab Saudi vs Timnas Indonesia: Jadwal Siaran Langsung Gratis di RCTI dan Prediksi Kualifikasi Piala Dunia 2026 Ronde 4\n\nhttps://t.co/Gj6vQrR9xG",
+      "cleaned_text": "4 cara nonton live streaming arab saudi vs timnas indonesia jadwal siar langsung gratis di rcti dan prediksi kualifikasi piala dunia 2026 ronde 4 https t co gj6vqrr9xg",
+      "sentiment": "positif",
+      "positive_score": 2,
+      "negative_score": 1,
+      "positive_tokens": [
+        "gratis",
+        "piala"
+      ],
+      "negative_tokens": [
+        "cara"
+      ]
+    },
+    {
+      "original_text": "Jadwal Timnas Indonesia Vs Arab Saudi di Kualifikasi Piala Dunia 2026, Malam Ini \n\nSelengkapnya &gt;&gt;&gt; https://t.co/PrizDhK1ki  \n\nhttps://t.co/ViLrAiZPPa",
+      "cleaned_text": "jadwal timnas indonesia vs arab saudi di kualifikasi piala dunia 2026 malam ini lengkap gt gt gt https t co prizdhk1ki https t co vilraizppa",
+      "sentiment": "netral",
+      "positive_score": 1,
+      "negative_score": 1,
+      "positive_tokens": [
+        "piala"
+      ],
+      "negative_tokens": [
+        "lengkap"
+      ]
+    },
+    {
+      "original_text": "Menanti Magis Ole Romeny dalam Laga Timnas Indonesia vs Arab Saudi di Kualifikasi Piala Dunia 2026\n\nTimnas Indonesia akan menghadapi dua laga penentuan yang sangat krusial dalam Grup B ronde keempat Kualifikasi Piala Dunia 2026 zona Asia. Pertandingan penting ini akan https://t.co/hpRE78Pj9S",
+      "cleaned_text": "nanti magis ole romeny dalam laga timnas indonesia vs arab saudi di kualifikasi piala dunia 2026 timnas indonesia akan hadap dua laga tentu yang sangat krusial dalam grup b ronde empat kualifikasi piala dunia 2026 zona asia tanding penting ini akan https t co hpre78pj9s",
+      "sentiment": "positif",
+      "positive_score": 4,
+      "negative_score": 0,
+      "positive_tokens": [
+        "piala",
+        "sangat",
+        "piala",
+        "penting"
+      ],
+      "negative_tokens": []
+    },
+    {
+      "original_text": "GIVEAWAY TIME!\n\nNanti laga Timnas vs Saudi Arabia\nKalo Indonesia menang gua bakal bagi-bagi 200k untuk 4 pemenang. Masing-masing 50k\nSyarat :\n• retweet\n• like\n• komen bebas\n\nPemenang diundi besok yaa.\n\n#TimnasDay https://t.co/ODQU3ZWRfw",
+      "cleaned_text": "giveaway time nanti laga timnas vs saudi arabia kalo indonesia menang gua bakal bagi bagi 200k untuk 4 menang masing masing 50k syarat retweet like komen bebas menang undi besok yaa timnasday https t co odqu3zwrfw",
+      "sentiment": "positif",
+      "positive_score": 4,
+      "negative_score": 1,
+      "positive_tokens": [
+        "menang",
+        "menang",
+        "bebas",
+        "menang"
+      ],
+      "negative_tokens": [
+        "gua"
+      ]
+    },
+    {
+      "original_text": "@annelinh_ Hi Kak, mohon maaf untuk Timnas Indonesia di world cup qualifiers fourth round tidak tayang di Vidio yaa  🙏-FH",
+      "cleaned_text": "annelinh hi kak mohon maaf untuk timnas indonesia di world cup qualifiers fourth round tidak tayang di vidio yaa fh",
+      "sentiment": "negatif",
+      "positive_score": 1,
+      "negative_score": 2,
+      "positive_tokens": [
+        "maaf"
+      ],
+      "negative_tokens": [
+        "tidak",
+        "tayang"
+      ]
+    }
+  ]
+}
